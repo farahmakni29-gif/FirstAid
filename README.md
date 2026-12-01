@@ -1,4 +1,4 @@
-# FirstAid
+# ResQ
 1. Présentation générale du projet
    
 1.1. Contexte

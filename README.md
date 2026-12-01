@@ -5,7 +5,7 @@
 
 Les premiers secours regroupent les gestes à appliquer face à une situation d'urgence avant l'arrivée des professionnels de santé. Pourtant, beaucoup de personnes ne connaissent pas les bons réflexes à adopter.
 
-FirstAid vise à rendre cet apprentissage plus accessible grâce à une plateforme interactive, simple à utiliser et organisée autour de contenus pédagogiques.
+ResQ vise à rendre cet apprentissage plus accessible grâce à une plateforme interactive, simple à utiliser et organisée autour de contenus pédagogiques.
 
 1.2. Objectifs
 - Sensibiliser les utilisateurs aux gestes de premiers secours.

@@ -1,0 +1,266 @@
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263445;
+  background: #f7f9fc;
+
+  --resq-primary: #12345a;
+  --resq-secondary: #2878b5;
+  --resq-danger: #dc3545;
+  --resq-light: #eaf3fa;
+  --resq-white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f7f9fc;
+  color: #263445;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* NAVBAR */
+.resq-navbar {
+  background-color: var(--resq-primary);
+  padding: 18px 0;
+}
+
+.resq-logo {
+  color: white !important;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.resq-logo span {
+  color: var(--resq-danger);
+}
+
+.resq-navbar .nav-link {
+  color: white;
+  font-weight: 500;
+}
+
+.resq-navbar .nav-link:hover {
+  color: #a9d8ff;
+}
+
+.btn-resq {
+  background-color: var(--resq-danger);
+  color: white;
+  border: none;
+  font-weight: 600;
+  padding: 12px 22px;
+}
+
+.btn-resq:hover {
+  background-color: #b92736;
+  color: white;
+}
+
+/* HERO */
+.hero-section {
+  background: linear-gradient(120deg, #12345a, #1c527e);
+  color: white;
+}
+
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+.hero-label,
+.section-label {
+  color: #ff8790;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero-title {
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  color: #ff7782;
+}
+
+.hero-description {
+  color: #dce9f5;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 570px;
+}
+
+.hero-symbol {
+  width: 260px;
+  height: 260px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  background: rgba(255,255,255,0.08);
+}
+
+.hero-symbol svg {
+  color: #ff7782;
+  font-size: 95px;
+}
+
+.hero-symbol span {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.hero-symbol small {
+  color: #dce9f5;
+}
+
+/* FEATURES */
+.features-section {
+  background-color: #f7f9fc;
+}
+
+.section-title {
+  color: var(--resq-primary);
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.feature-card {
+  background: white;
+  padding: 28px 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(18,52,90,0.07);
+  transition: transform 0.2s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  color: var(--resq-secondary);
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.feature-card h5 {
+  color: var(--resq-primary);
+  font-weight: 700;
+}
+
+.feature-card p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* EMERGENCY */
+.emergency-section {
+  background: #fff0f1;
+  color: #a32130;
+}
+
+.emergency-section h3 {
+  font-weight: 800;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-symbol {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-symbol svg {
+    font-size: 70px;
+  }
+}
+
+/* REGISTER PAGE */
+
+.register-section {
+  background: #f2f6fb;
+  min-height: 100vh;
+}
+
+.register-card {
+  background: #ffffff;
+  max-width: 750px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(18, 52, 90, 0.09);
+}
+
+.register-title {
+  color: var(--resq-primary);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.register-card .form-label {
+  color: #263445;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-card .form-control,
+.register-card .form-select {
+  min-height: 48px;
+  border: 1px solid #dce4ed;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.register-card .form-control:focus,
+.register-card .form-select:focus {
+  border-color: var(--resq-secondary);
+  box-shadow: 0 0 0 3px rgba(40, 120, 181, 0.12);
+}
+
+.register-link {
+  color: var(--resq-secondary);
+  font-weight: 700;
+}
+
+.register-link:hover {
+  color: var(--resq-danger);
+}
+
+@media (max-width: 576px) {
+  .register-card {
+    padding: 25px 18px;
+  }
+
+  .register-title {
+    font-size: 26px;
+  }
+}

@@ -14,3 +14,25 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# ResQ
+1. Présentation générale du projet
+   
+1.1. Contexte
+
+Les premiers secours regroupent les gestes à appliquer face à une situation d'urgence avant l'arrivée des professionnels de santé. Pourtant, beaucoup de personnes ne connaissent pas les bons réflexes à adopter.
+
+ResQ vise à rendre cet apprentissage plus accessible grâce à une plateforme interactive, simple à utiliser et organisée autour de contenus pédagogiques.
+
+1.2. Objectifs
+- Sensibiliser les utilisateurs aux gestes de premiers secours.
+- Présenter les conduites à tenir face à différentes situations.
+- Faciliter la mémorisation grâce à des quiz et des scénarios.
+- Permettre à chaque utilisateur de suivre sa progression.
+- Proposer une expérience d'apprentissage accessible sur ordinateur, tablette et téléphone.
+  
+1.3. Public cible
+- Étudiants.
+- Élèves et jeunes adultes.
+- Personnel non médical.
+- Toute personne souhaitant acquérir des connaissances de base en premiers secours.
+  

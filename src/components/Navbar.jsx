@@ -5,6 +5,7 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg resq-navbar">
       <div className="container">
+
         <Link className="navbar-brand resq-logo" to="/">
           ResQ<span>.</span>
         </Link>
@@ -23,20 +24,31 @@ function Navbar() {
 
         <div className="collapse navbar-collapse" id="resqMenu">
           <ul className="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
             <li className="nav-item">
-              <Link className="nav-link" to="/">Accueil</Link>
+              <Link className="nav-link" to="/">
+                Accueil
+              </Link>
             </li>
+
             <li className="nav-item">
-              <a className="nav-link" href="#formations">Formations</a>
+              <Link className="nav-link" to="/formations">
+                Formations
+              </Link>
             </li>
+
             <li className="nav-item">
-              <a className="nav-link" href="#urgences">Urgences</a>
+              <a className="nav-link" href="#urgences">
+                Urgences
+              </a>
             </li>
+
             <li className="nav-item">
               <Link className="btn btn-resq" to="/login">
                 Connexion
               </Link>
             </li>
+
           </ul>
         </div>
       </div>
@@ -45,3 +57,4 @@ function Navbar() {
 }
 
 export default Navbar;
+

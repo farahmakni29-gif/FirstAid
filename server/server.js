@@ -13,7 +13,9 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.json({ message: "API FirstAid" });
 });
+
 app.use("/api/auth", require("./routes/auth"));
+app.use("/api/courses", require("./routes/courses"));
 
 const PORT = process.env.PORT || 5000;
 

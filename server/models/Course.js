@@ -2,16 +2,20 @@ const mongoose = require("mongoose");
 
 const courseSchema = new mongoose.Schema(
   {
+    formationId: { type: Number, required: true, unique: true },
     title: { type: String, required: true, trim: true },
     category: { type: String, required: true },
-    level: { type: String, enum: ["débutant", "intermédiaire", "avancé"], default: "débutant" },
-    intro: { type: String, required: true },
-    steps: [{ text: { type: String, required: true }, image: String }],
-    warnings: [String],
-    emergencyNumber: { type: String, default: "190" },
+    duration: { type: String },
+    level: { type: String, required: true },
+    introduction: { type: String, required: true },
+    objectives: [String],
+    lessons: [
+      {
+        title: { type: String, required: true },
+        content: { type: String, required: true },
+      },
+    ],
     sources: [String],
-    videoUrl: String,
-    order: { type: Number, default: 0 },
   },
   { timestamps: true }
 );

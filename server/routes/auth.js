@@ -5,6 +5,15 @@ const jwt = require("jsonwebtoken");
 const { body, validationResult } = require("express-validator");
 const User = require("../models/User");
 
+const rateLimit = require("express-rate-limit");
+
+const authLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 30,
+  message: { message: "Trop de tentatives, réessayez plus tard" },
+});
+
+
 const router = express.Router();
 
 const createToken = (user) =>
@@ -14,6 +23,7 @@ const createToken = (user) =>
 
 router.post(
   "/register",
+  authLimiter,
   [
     body("lastName").trim().notEmpty().withMessage("Nom requis"),
     body("firstName").trim().notEmpty().withMessage("Prénom requis"),
@@ -74,6 +84,7 @@ router.post(
 
 router.post(
   "/login",
+  authLimiter,
   [body("email").isEmail(), body("password").notEmpty()],
   async (req, res) => {
     const errors = validationResult(req);

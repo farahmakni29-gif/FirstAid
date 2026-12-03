@@ -6,6 +6,7 @@ export const formationsData = [
     category: 'Urgences vitales',
     duration: '20 minutes',
     level: 'Débutant',
+    image: '/images/rcp.jpg',
     introduction:
       'Apprenez à reconnaître un arrêt cardiaque, à alerter les secours et à découvrir les gestes de réanimation cardiopulmonaire.',
     objectives: [
@@ -37,12 +38,14 @@ export const formationsData = [
       }
     ]
   },
+
   {
     id: 2,
     title: 'Étouffement',
     category: 'Urgences respiratoires',
     duration: '15 minutes',
     level: 'Débutant',
+    image: '/images/etouffement.jpg',
     introduction:
       'Apprenez à reconnaître une obstruction des voies aériennes et à comprendre les gestes de premiers secours.',
     objectives: [
@@ -69,12 +72,14 @@ export const formationsData = [
       }
     ]
   },
+
   {
     id: 3,
     title: 'Hémorragies et blessures',
     category: 'Traumatismes',
     duration: '15 minutes',
     level: 'Débutant',
+    image: '/images/hemorragie.jpg',
     introduction:
       'Découvrez comment reconnaître un saignement important et protéger une victime.',
     objectives: [
@@ -101,12 +106,14 @@ export const formationsData = [
       }
     ]
   },
+
   {
     id: 4,
     title: 'Brûlures',
     category: 'Accidents domestiques',
     duration: '10 minutes',
     level: 'Débutant',
+    image: '/images/brulures.jpg',
     introduction:
       'Apprenez à reconnaître une brûlure et à comprendre les premiers gestes de protection.',
     objectives: [

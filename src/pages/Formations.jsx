@@ -1,99 +1,67 @@
 
 import { Link } from 'react-router-dom';
-import {
-  FaHeartPulse,
-  FaLungs,
-  FaBandage,
-  FaFire
-} from 'react-icons/fa6';
-
-const formations = [
-  {
-    id: 1,
-    title: 'Arrêt cardiaque et RCP',
-    description: 'Reconnaître un arrêt cardiaque et découvrir les gestes de réanimation.',
-    icon: <FaHeartPulse />,
-    level: 'Débutant',
-    duration: '20 min'
-  },
-  {
-    id: 2,
-    title: 'Étouffement',
-    description: 'Reconnaître une obstruction des voies aériennes et agir rapidement.',
-    icon: <FaLungs />,
-    level: 'Débutant',
-    duration: '15 min'
-  },
-  {
-    id: 3,
-    title: 'Hémorragies et blessures',
-    description: 'Apprendre à reconnaître une hémorragie et protéger une victime.',
-    icon: <FaBandage />,
-    level: 'Débutant',
-    duration: '15 min'
-  },
-  {
-    id: 4,
-    title: 'Brûlures',
-    description: 'Découvrir les premiers gestes adaptés face à une brûlure.',
-    icon: <FaFire />,
-    level: 'Débutant',
-    duration: '10 min'
-  }
-];
+import { formationsData } from '../data/formationsData';
 
 function Formations() {
   return (
     <section className="container py-5">
-
       <div className="text-center mb-5">
-        <h1 className="register-title">Nos formations</h1>
-
+        <h1 className="fw-bold">Nos formations</h1>
         <p className="text-secondary">
-          Apprenez les gestes essentiels qui peuvent sauver des vies.
+          Apprenez les gestes essentiels de premiers secours.
         </p>
       </div>
 
       <div className="row g-4">
-
-        {formations.map((formation) => (
+        {formationsData.map((formation) => (
           <div className="col-md-6 col-lg-3" key={formation.id}>
+            <div className="card h-100 shadow-sm border-0">
 
-            <div className="card h-100 shadow-sm border-0 p-3">
+              <img
+                src={formation.image}
+                alt={formation.title}
+                className="card-img-top"
+                style={{
+                  height: '190px',
+                  objectFit: 'cover'
+                }}
+              />
 
-              <div className="fs-1 mb-3 text-primary">
-                {formation.icon}
-              </div>
+              <div className="card-body d-flex flex-column">
 
-              <h5>{formation.title}</h5>
+                <span className="badge bg-primary mb-2 align-self-start">
+                  {formation.category}
+                </span>
 
-              <p className="text-secondary">
-                {formation.description}
-              </p>
+                <h5 className="card-title fw-bold">
+                  {formation.title}
+                </h5>
 
-              <div className="mt-auto">
+                <p className="card-text text-secondary">
+                  {formation.introduction}
+                </p>
 
-                <div className="d-flex justify-content-between mb-3">
-                  <small>{formation.level}</small>
-                  <small>{formation.duration}</small>
+                <div className="mt-auto">
+                  <div className="d-flex justify-content-between mb-3">
+                    <small>⏱ {formation.duration}</small>
+                    <small>🎓 {formation.level}</small>
+                  </div>
+
+                  <Link
+                    to={`/formation/${formation.id}`}
+                    className="btn btn-primary w-100"
+                  >
+                    Découvrir la formation
+                  </Link>
                 </div>
-
-                <Link
-                  to={`/formation/${formation.id}`}
-                  className="btn btn-resq w-100"
-                >
-                  Découvrir
-                </Link>
 
               </div>
             </div>
           </div>
         ))}
-
       </div>
     </section>
   );
 }
 
 export default Formations;
-

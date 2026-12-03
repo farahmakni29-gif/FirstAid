@@ -7,6 +7,7 @@ const courseSchema = new mongoose.Schema(
     category: { type: String, required: true },
     duration: { type: String },
     level: { type: String, required: true },
+    image: { type: String },
     introduction: { type: String, required: true },
     objectives: [String],
     lessons: [

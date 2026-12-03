@@ -17,6 +17,7 @@ app.get("/", (req, res) => {
 app.use("/api/auth", require("./routes/auth"));
 app.use("/api/courses", require("./routes/courses"));
 app.use("/api/results", require("./routes/results"));
+app.use("/api/questions", require("./routes/questions"));
 const PORT = process.env.PORT || 5000;
 
 mongoose
